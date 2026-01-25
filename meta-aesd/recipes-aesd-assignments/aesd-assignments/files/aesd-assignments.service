@@ -1,0 +1,11 @@
+[Unit]
+  Description=My Custom Program
+  After=network.target
+
+  [Service]
+  ExecStart=/usr/bin/aesdsocket
+  Type=simple
+  Restart=on-failure
+
+  [Install]
+  WantedBy=multi-user.target
